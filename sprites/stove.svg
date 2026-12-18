@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="st86" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8e8f0"/><stop offset="1" stop-color="#a4a4b8"/></linearGradient></defs>
+    <ellipse cx="80" cy="152" rx="66" ry="7" fill="#000" opacity="0.25"/>
+    <rect x="16" y="40" width="128" height="108" rx="12" fill="url(#st86)" stroke="#3b1f2b" stroke-width="5"/>
+    <rect x="12" y="30" width="136" height="20" rx="8" fill="#3e3e52" stroke="#3b1f2b" stroke-width="5"/>
+    <ellipse cx="52" cy="38" rx="20" ry="5" fill="#222" stroke="#666" stroke-width="2"/><ellipse cx="108" cy="38" rx="20" ry="5" fill="#222" stroke="#666" stroke-width="2"/>
+    <rect x="32" y="74" width="96" height="58" rx="8" fill="#2a2a3a" stroke="#3b1f2b" stroke-width="4"/>
+    <rect x="40" y="82" width="80" height="40" rx="6" fill="#ff9a4a" opacity=".35"/>
+    <rect x="48" y="62" width="64" height="6" rx="3" fill="#ccc" stroke="#3b1f2b" stroke-width="2"/>
+    <circle cx="34" cy="58" r="5" fill="#ff5a5a" stroke="#3b1f2b" stroke-width="2"/><circle cx="126" cy="58" r="5" fill="#ff5a5a" stroke="#3b1f2b" stroke-width="2"/>
+    <ellipse cx="40" cy="50" rx="14" ry="3" fill="#fff" opacity="0.35" transform="rotate(0 40 50)"/></svg>

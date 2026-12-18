@@ -1,0 +1,4 @@
+Modelos 3D de terceiros — todos em domínio público (CC0 1.0), uso comercial livre, sem atribuição obrigatória:
+- rest/, furn/, city/: KayKit Restaurant Bits, Furniture Bits e City Builder Bits — Kay Lousberg (www.kaylousberg.com)
+- chars/: Mini Characters 2.0 — Kenney (www.kenney.nl)
+Créditos voluntários na tela "Sobre" do jogo.

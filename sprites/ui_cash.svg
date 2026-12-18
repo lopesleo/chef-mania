@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><defs><linearGradient id="g98" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9ab8"/><stop offset="1" stop-color="#d9546f"/></linearGradient></defs><ellipse cx="64" cy="116" rx="40" ry="7" fill="#000" opacity="0.22"/>
+    <path d="M24 64h80l8 44H16z" fill="url(#g98)" stroke="#3b1f2b" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="34" y="26" width="60" height="38" rx="6" fill="#3b3f52" stroke="#3b1f2b" stroke-width="5"/>
+    <rect x="42" y="34" width="44" height="16" rx="3" fill="#7dffb0"/><text x="64" y="47" font-family="Arial Black" font-size="13" text-anchor="middle" fill="#1e6a3a">$$</text>
+    <rect x="30" y="74" width="12" height="8" rx="2" fill="#fff4e0" stroke="#3b1f2b" stroke-width="2"/><rect x="48" y="74" width="12" height="8" rx="2" fill="#fff4e0" stroke="#3b1f2b" stroke-width="2"/><rect x="66" y="74" width="12" height="8" rx="2" fill="#fff4e0" stroke="#3b1f2b" stroke-width="2"/><rect x="84" y="74" width="12" height="8" rx="2" fill="#fff4e0" stroke="#3b1f2b" stroke-width="2"/>
+    <rect x="34" y="92" width="60" height="10" rx="3" fill="#f0a91c" stroke="#3b1f2b" stroke-width="3"/></svg>
