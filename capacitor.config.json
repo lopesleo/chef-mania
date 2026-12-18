@@ -1,0 +1,9 @@
+{
+  "appId": "com.chefmania.app",
+  "appName": "Chef Mania",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#ff9f6b" },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_icon", "iconColor": "#c9457a" }
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><defs><radialGradient id="t8" cx="0.35" cy="0.3" r="0.85"><stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#d81b3c"/></radialGradient><linearGradient id="l9" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7be07f"/><stop offset="1" stop-color="#2e8b3a"/></linearGradient></defs>
+    <ellipse cx="64" cy="114" rx="40" ry="8" fill="#000" opacity="0.25"/>
+    <path d="M64 30c26 0 46 16 46 42s-20 42-46 42-46-16-46-42 20-42 46-42z" fill="url(#t8)" stroke="#3b1f2b" stroke-width="5"/>
+    <path d="M40 46c-6 10-8 22-4 34" stroke="#b3132b" stroke-width="3" fill="none" opacity=".5" stroke-linecap="round"/>
+    <path d="M88 46c6 10 8 22 4 34" stroke="#b3132b" stroke-width="3" fill="none" opacity=".5" stroke-linecap="round"/>
+    <ellipse cx="46" cy="52" rx="12" ry="7" fill="#fff" opacity="0.55" transform="rotate(-30 46 52)"/>
+    <path d="M64 40l-8-12 8 4 8-6-2 12 14 0-12 7 6 10-14-7-12 8 2-12-14-2z" fill="url(#l9)" stroke="#3b1f2b" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M64 32v-14" stroke="#3b1f2b" stroke-width="9" stroke-linecap="round"/>
+    <path d="M64 32v-14" stroke="#3c9a3f" stroke-width="4" stroke-linecap="round"/></svg>

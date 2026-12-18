@@ -1,0 +1,4 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+  <!-- chef hat silhouette (notification icons must be single-color white) -->
+  <path android:fillColor="#FFFFFFFF" android:pathData="M7,20h10v-2H7V20zM17.5,6.5c-0.4,0 -0.8,0.1 -1.2,0.2C15.6,5.1 13.9,4 12,4S8.4,5.1 7.7,6.7C7.3,6.6 6.9,6.5 6.5,6.5C4.6,6.5 3,8.1 3,10c0,1.6 1.1,3 2.7,3.4L7,17h10l1.3,-3.6C19.9,13 21,11.6 21,10C21,8.1 19.4,6.5 17.5,6.5z"/>
+</vector>

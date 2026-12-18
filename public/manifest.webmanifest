@@ -1,0 +1,14 @@
+{
+  "name": "Chef Mania",
+  "short_name": "Chef Mania",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#ff9f6b",
+  "theme_color": "#c9457a",
+  "icons": [
+    { "src": "sprites/app_icon_192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "sprites/app_icon_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
